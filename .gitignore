@@ -1,0 +1,13 @@
+data/handbook.md
+data/sample_qa.json
+.hrassist/
+hrassist/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.egg-info/
+dist/
+build/
